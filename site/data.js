@@ -1,14 +1,37 @@
 window.SCANNER_DATA = {
   "scan_date": "2026-12-01",
-  "scan_timestamp": "2026-12-01T06:49:26.694427+08:00",
+  "scan_timestamp": "2026-12-01T07:52:34.557853+08:00",
   "previous_date": "2026-11-28",
   "total_universe": 5999,
-  "data_available": 2786,
-  "total_qualified": 67,
-  "new_count": 18,
+  "data_available": 2804,
+  "total_qualified": 68,
+  "new_count": 19,
   "removed_count": 9,
   "kept_count": 49,
   "stocks": [
+    {
+      "ticker": "3774.HK",
+      "code": "3774",
+      "category": "standard",
+      "close": 36.84,
+      "above_ma50_pct": 11.6,
+      "pct_5d": -3.36,
+      "pct_20d": 29.26,
+      "pct_from_52w_high": -15.23,
+      "pct_from_52w_low": 1037.04,
+      "avg_turnover_m": 16.26,
+      "last_date": "2026-11-30",
+      "ma50": 33.01,
+      "ma100": 25.17,
+      "ma200": 16.593,
+      "name": "3774",
+      "market_cap": 13340207104,
+      "market_cap_b": 13.34,
+      "sector": "Consumer Cyclical",
+      "rs_rating": 99,
+      "streak": 107,
+      "is_new": false
+    },
     {
       "ticker": "2272.HK",
       "code": "2272",
@@ -32,31 +55,8 @@ window.SCANNER_DATA = {
       "market_cap": 0,
       "market_cap_b": 0,
       "sector": "",
-      "rs_rating": 99,
-      "streak": 2,
-      "is_new": false
-    },
-    {
-      "ticker": "3774.HK",
-      "code": "3774",
-      "category": "standard",
-      "close": 36.84,
-      "above_ma50_pct": 11.6,
-      "pct_5d": -3.36,
-      "pct_20d": 29.26,
-      "pct_from_52w_high": -15.23,
-      "pct_from_52w_low": 1037.04,
-      "avg_turnover_m": 16.26,
-      "last_date": "2026-11-30",
-      "ma50": 33.01,
-      "ma100": 25.17,
-      "ma200": 16.593,
-      "name": "3774",
-      "market_cap": 13340207104,
-      "market_cap_b": 13.34,
-      "sector": "Consumer Cyclical",
-      "rs_rating": 99,
-      "streak": 106,
+      "rs_rating": 98,
+      "streak": 3,
       "is_new": false
     },
     {
@@ -83,7 +83,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "Technology",
       "rs_rating": 98,
-      "streak": 32,
+      "streak": 33,
       "is_new": false
     },
     {
@@ -106,7 +106,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 9.37,
       "sector": "Consumer Defensive",
       "rs_rating": 97,
-      "streak": 112,
+      "streak": 113,
       "is_new": false
     },
     {
@@ -152,7 +152,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 257.07,
       "sector": "Healthcare",
       "rs_rating": 95,
-      "streak": 28,
+      "streak": 29,
       "is_new": false
     },
     {
@@ -174,8 +174,8 @@ window.SCANNER_DATA = {
       "market_cap": 77727424512,
       "market_cap_b": 77.73,
       "sector": "Real Estate",
-      "rs_rating": 95,
-      "streak": 32,
+      "rs_rating": 94,
+      "streak": 33,
       "is_new": false
     },
     {
@@ -198,7 +198,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 20.82,
       "sector": "Communication Services",
       "rs_rating": 94,
-      "streak": 10,
+      "streak": 11,
       "is_new": false
     },
     {
@@ -267,7 +267,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 33.22,
       "sector": "Basic Materials",
       "rs_rating": 93,
-      "streak": 26,
+      "streak": 27,
       "is_new": false
     },
     {
@@ -290,7 +290,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 67.46,
       "sector": "Consumer Defensive",
       "rs_rating": 93,
-      "streak": 32,
+      "streak": 33,
       "is_new": false
     },
     {
@@ -336,7 +336,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 21.62,
       "sector": "Industrials",
       "rs_rating": 93,
-      "streak": 63,
+      "streak": 64,
       "is_new": false
     },
     {
@@ -359,7 +359,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 14.3,
       "sector": "Financial Services",
       "rs_rating": 93,
-      "streak": 12,
+      "streak": 13,
       "is_new": false
     },
     {
@@ -405,8 +405,35 @@ window.SCANNER_DATA = {
       "market_cap_b": 18.14,
       "sector": "Consumer Cyclical",
       "rs_rating": 92,
-      "streak": 50,
+      "streak": 51,
       "is_new": false
+    },
+    {
+      "ticker": "2636.HK",
+      "code": "2636",
+      "category": "new",
+      "close": 45.18,
+      "above_ma50_pct": 2.16,
+      "pct_5d": 3.1,
+      "pct_20d": 27.12,
+      "pct_from_52w_high": -6.58,
+      "pct_from_52w_low": 36.41,
+      "avg_turnover_m": 36.44,
+      "last_date": "2026-11-30",
+      "ma10": 44.226,
+      "ma20": 41.469,
+      "ipo_high": 34.96,
+      "days_listed": 32,
+      "ma50": 44.226,
+      "ma100": 41.469,
+      "ma200": 41.469,
+      "name": "2636",
+      "market_cap": 0,
+      "market_cap_b": 0,
+      "sector": "",
+      "rs_rating": 92,
+      "streak": 1,
+      "is_new": true
     },
     {
       "ticker": "1797.HK",
@@ -451,7 +478,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 14.75,
       "sector": "Industrials",
       "rs_rating": 91,
-      "streak": 35,
+      "streak": 36,
       "is_new": false
     },
     {
@@ -474,7 +501,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 22.87,
       "sector": "Financial Services",
       "rs_rating": 91,
-      "streak": 30,
+      "streak": 31,
       "is_new": false
     },
     {
@@ -520,7 +547,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 14.94,
       "sector": "Consumer Defensive",
       "rs_rating": 90,
-      "streak": 32,
+      "streak": 33,
       "is_new": false
     },
     {
@@ -566,7 +593,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 330.97,
       "sector": "Financial Services",
       "rs_rating": 90,
-      "streak": 32,
+      "streak": 33,
       "is_new": false
     },
     {
@@ -589,7 +616,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 12.87,
       "sector": "Healthcare",
       "rs_rating": 90,
-      "streak": 18,
+      "streak": 19,
       "is_new": false
     },
     {
@@ -612,7 +639,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 638.87,
       "sector": "Financial Services",
       "rs_rating": 90,
-      "streak": 156,
+      "streak": 157,
       "is_new": false
     },
     {
@@ -635,7 +662,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 330.68,
       "sector": "Industrials",
       "rs_rating": 90,
-      "streak": 36,
+      "streak": 37,
       "is_new": false
     },
     {
@@ -658,7 +685,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 216.79,
       "sector": "Consumer Cyclical",
       "rs_rating": 89,
-      "streak": 4,
+      "streak": 5,
       "is_new": false
     },
     {
@@ -681,7 +708,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 9.99,
       "sector": "Energy",
       "rs_rating": 89,
-      "streak": 30,
+      "streak": 31,
       "is_new": false
     },
     {
@@ -704,30 +731,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 2291.62,
       "sector": "Financial Services",
       "rs_rating": 89,
-      "streak": 156,
-      "is_new": false
-    },
-    {
-      "ticker": "1766.HK",
-      "code": "1766",
-      "category": "standard",
-      "close": 5.6,
-      "above_ma50_pct": 4.49,
-      "pct_5d": 1.73,
-      "pct_20d": 8.0,
-      "pct_from_52w_high": -5.89,
-      "pct_from_52w_low": 28.32,
-      "avg_turnover_m": 119.3,
-      "last_date": "2026-11-30",
-      "ma50": 5.359,
-      "ma100": 5.179,
-      "ma200": 5.106,
-      "name": "中國中車",
-      "market_cap": 153108430848,
-      "market_cap_b": 153.11,
-      "sector": "Industrials",
-      "rs_rating": 88,
-      "streak": 52,
+      "streak": 157,
       "is_new": false
     },
     {
@@ -750,7 +754,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 27.94,
       "sector": "Financial Services",
       "rs_rating": 88,
-      "streak": 26,
+      "streak": 27,
       "is_new": false
     },
     {
@@ -773,7 +777,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 66.75,
       "sector": "Industrials",
       "rs_rating": 88,
-      "streak": 28,
+      "streak": 29,
       "is_new": false
     },
     {
@@ -796,7 +800,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 165.66,
       "sector": "Utilities",
       "rs_rating": 88,
-      "streak": 96,
+      "streak": 97,
       "is_new": false
     },
     {
@@ -819,7 +823,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 106.66,
       "sector": "Real Estate",
       "rs_rating": 87,
-      "streak": 2,
+      "streak": 3,
       "is_new": false
     },
     {
@@ -842,7 +846,30 @@ window.SCANNER_DATA = {
       "market_cap_b": 145.84,
       "sector": "Real Estate",
       "rs_rating": 87,
-      "streak": 32,
+      "streak": 33,
+      "is_new": false
+    },
+    {
+      "ticker": "1766.HK",
+      "code": "1766",
+      "category": "standard",
+      "close": 5.6,
+      "above_ma50_pct": 4.49,
+      "pct_5d": 1.73,
+      "pct_20d": 8.0,
+      "pct_from_52w_high": -5.89,
+      "pct_from_52w_low": 28.32,
+      "avg_turnover_m": 119.3,
+      "last_date": "2026-11-30",
+      "ma50": 5.359,
+      "ma100": 5.179,
+      "ma200": 5.106,
+      "name": "中國中車",
+      "market_cap": 153108430848,
+      "market_cap_b": 153.11,
+      "sector": "Industrials",
+      "rs_rating": 87,
+      "streak": 53,
       "is_new": false
     },
     {
@@ -865,7 +892,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 648.91,
       "sector": "Consumer Cyclical",
       "rs_rating": 87,
-      "streak": 32,
+      "streak": 33,
       "is_new": false
     },
     {
@@ -888,7 +915,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 8.87,
       "sector": "Industrials",
       "rs_rating": 87,
-      "streak": 35,
+      "streak": 36,
       "is_new": false
     },
     {
@@ -911,7 +938,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 2466.33,
       "sector": "Financial Services",
       "rs_rating": 87,
-      "streak": 35,
+      "streak": 36,
       "is_new": false
     },
     {
@@ -934,30 +961,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 70.23,
       "sector": "Consumer Defensive",
       "rs_rating": 86,
-      "streak": 32,
-      "is_new": false
-    },
-    {
-      "ticker": "0006.HK",
-      "code": "0006",
-      "category": "standard",
-      "close": 64.6,
-      "above_ma50_pct": 3.1,
-      "pct_5d": -2.71,
-      "pct_20d": 1.41,
-      "pct_from_52w_high": -3.58,
-      "pct_from_52w_low": 33.03,
-      "avg_turnover_m": 193.65,
-      "last_date": "2026-11-30",
-      "ma50": 62.659,
-      "ma100": 60.756,
-      "ma200": 60.003,
-      "name": "電能實業",
-      "market_cap": 137243172864,
-      "market_cap_b": 137.24,
-      "sector": "Utilities",
-      "rs_rating": 86,
-      "streak": 50,
+      "streak": 33,
       "is_new": false
     },
     {
@@ -980,7 +984,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 19.97,
       "sector": "Industrials",
       "rs_rating": 86,
-      "streak": 32,
+      "streak": 33,
       "is_new": false
     },
     {
@@ -1007,6 +1011,29 @@ window.SCANNER_DATA = {
       "is_new": true
     },
     {
+      "ticker": "0006.HK",
+      "code": "0006",
+      "category": "standard",
+      "close": 64.6,
+      "above_ma50_pct": 3.1,
+      "pct_5d": -2.71,
+      "pct_20d": 1.41,
+      "pct_from_52w_high": -3.58,
+      "pct_from_52w_low": 33.03,
+      "avg_turnover_m": 193.65,
+      "last_date": "2026-11-30",
+      "ma50": 62.659,
+      "ma100": 60.756,
+      "ma200": 60.003,
+      "name": "電能實業",
+      "market_cap": 137243172864,
+      "market_cap_b": 137.24,
+      "sector": "Utilities",
+      "rs_rating": 85,
+      "streak": 51,
+      "is_new": false
+    },
+    {
       "ticker": "1972.HK",
       "code": "1972",
       "category": "standard",
@@ -1026,7 +1053,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 143.94,
       "sector": "Real Estate",
       "rs_rating": 85,
-      "streak": 35,
+      "streak": 36,
       "is_new": false
     },
     {
@@ -1049,7 +1076,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 179.54,
       "sector": "Real Estate",
       "rs_rating": 84,
-      "streak": 26,
+      "streak": 27,
       "is_new": false
     },
     {
@@ -1072,7 +1099,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 174.73,
       "sector": "Utilities",
       "rs_rating": 84,
-      "streak": 34,
+      "streak": 35,
       "is_new": false
     },
     {
@@ -1095,7 +1122,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 13.59,
       "sector": "Basic Materials",
       "rs_rating": 83,
-      "streak": 8,
+      "streak": 9,
       "is_new": false
     },
     {
@@ -1118,31 +1145,8 @@ window.SCANNER_DATA = {
       "market_cap_b": 33.56,
       "sector": "Consumer Defensive",
       "rs_rating": 83,
-      "streak": 18,
+      "streak": 19,
       "is_new": false
-    },
-    {
-      "ticker": "0392.HK",
-      "code": "0392",
-      "category": "standard",
-      "close": 31.52,
-      "above_ma50_pct": 4.19,
-      "pct_5d": 1.81,
-      "pct_20d": 4.72,
-      "pct_from_52w_high": -8.95,
-      "pct_from_52w_low": 20.51,
-      "avg_turnover_m": 39.82,
-      "last_date": "2026-11-30",
-      "ma50": 30.253,
-      "ma100": 30.142,
-      "ma200": 30.252,
-      "name": "北京控股",
-      "market_cap": 39752904704,
-      "market_cap_b": 39.75,
-      "sector": "Industrials",
-      "rs_rating": 83,
-      "streak": 1,
-      "is_new": true
     },
     {
       "ticker": "0135.HK",
@@ -1164,31 +1168,8 @@ window.SCANNER_DATA = {
       "market_cap_b": 64.41,
       "sector": "Energy",
       "rs_rating": 83,
-      "streak": 52,
+      "streak": 53,
       "is_new": false
-    },
-    {
-      "ticker": "0293.HK",
-      "code": "0293",
-      "category": "standard",
-      "close": 14.4,
-      "above_ma50_pct": 0.31,
-      "pct_5d": -7.4,
-      "pct_20d": 4.05,
-      "pct_from_52w_high": -10.0,
-      "pct_from_52w_low": 31.99,
-      "avg_turnover_m": 416.94,
-      "last_date": "2026-11-30",
-      "ma50": 14.355,
-      "ma100": 14.213,
-      "ma200": 13.105,
-      "name": "國泰航空",
-      "market_cap": 76622217216,
-      "market_cap_b": 76.62,
-      "sector": "Industrials",
-      "rs_rating": 83,
-      "streak": 1,
-      "is_new": true
     },
     {
       "ticker": "3441.HK",
@@ -1214,6 +1195,29 @@ window.SCANNER_DATA = {
       "is_new": true
     },
     {
+      "ticker": "0392.HK",
+      "code": "0392",
+      "category": "standard",
+      "close": 31.52,
+      "above_ma50_pct": 4.19,
+      "pct_5d": 1.81,
+      "pct_20d": 4.72,
+      "pct_from_52w_high": -8.95,
+      "pct_from_52w_low": 20.51,
+      "avg_turnover_m": 39.82,
+      "last_date": "2026-11-30",
+      "ma50": 30.253,
+      "ma100": 30.142,
+      "ma200": 30.252,
+      "name": "北京控股",
+      "market_cap": 39752904704,
+      "market_cap_b": 39.75,
+      "sector": "Industrials",
+      "rs_rating": 82,
+      "streak": 1,
+      "is_new": true
+    },
+    {
       "ticker": "2714.HK",
       "code": "2714",
       "category": "standard",
@@ -1232,6 +1236,29 @@ window.SCANNER_DATA = {
       "market_cap": 0,
       "market_cap_b": 0,
       "sector": "",
+      "rs_rating": 82,
+      "streak": 1,
+      "is_new": true
+    },
+    {
+      "ticker": "0293.HK",
+      "code": "0293",
+      "category": "standard",
+      "close": 14.4,
+      "above_ma50_pct": 0.31,
+      "pct_5d": -7.4,
+      "pct_20d": 4.05,
+      "pct_from_52w_high": -10.0,
+      "pct_from_52w_low": 31.99,
+      "avg_turnover_m": 416.94,
+      "last_date": "2026-11-30",
+      "ma50": 14.355,
+      "ma100": 14.213,
+      "ma200": 13.105,
+      "name": "國泰航空",
+      "market_cap": 76622217216,
+      "market_cap_b": 76.62,
+      "sector": "Industrials",
       "rs_rating": 82,
       "streak": 1,
       "is_new": true
@@ -1302,7 +1329,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 136.59,
       "sector": "Utilities",
       "rs_rating": 80,
-      "streak": 32,
+      "streak": 33,
       "is_new": false
     },
     {
@@ -1325,7 +1352,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 190.24,
       "sector": "Utilities",
       "rs_rating": 80,
-      "streak": 32,
+      "streak": 33,
       "is_new": false
     },
     {
@@ -1348,7 +1375,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 37.59,
       "sector": "Industrials",
       "rs_rating": 79,
-      "streak": 28,
+      "streak": 29,
       "is_new": false
     },
     {
@@ -1393,8 +1420,8 @@ window.SCANNER_DATA = {
       "market_cap": 0,
       "market_cap_b": 0,
       "sector": "",
-      "rs_rating": 79,
-      "streak": 32,
+      "rs_rating": 78,
+      "streak": 33,
       "is_new": false
     },
     {
@@ -1417,7 +1444,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 78,
-      "streak": 72,
+      "streak": 73,
       "is_new": false
     },
     {
@@ -1463,7 +1490,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 76,
-      "streak": 233,
+      "streak": 234,
       "is_new": false
     },
     {
@@ -1486,7 +1513,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 76,
-      "streak": 233,
+      "streak": 234,
       "is_new": false
     },
     {
@@ -1509,7 +1536,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 75,
-      "streak": 48,
+      "streak": 49,
       "is_new": false
     },
     {
@@ -1559,7 +1586,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 13.86,
       "sector": "Technology",
       "rs_rating": 21,
-      "streak": 6,
+      "streak": 7,
       "is_new": false
     }
   ],
