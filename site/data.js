@@ -1,9 +1,9 @@
 window.SCANNER_DATA = {
   "scan_date": "2026-12-10",
-  "scan_timestamp": "2026-12-10T08:19:58.216233+08:00",
+  "scan_timestamp": "2026-12-10T09:15:20.381229+08:00",
   "previous_date": "2026-12-09",
   "total_universe": 5999,
-  "data_available": 2806,
+  "data_available": 2801,
   "total_qualified": 65,
   "new_count": 5,
   "removed_count": 4,
@@ -33,7 +33,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 99,
-      "streak": 8,
+      "streak": 9,
       "is_new": false
     },
     {
@@ -56,7 +56,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 13.34,
       "sector": "Consumer Cyclical",
       "rs_rating": 99,
-      "streak": 116,
+      "streak": 117,
       "is_new": false
     },
     {
@@ -83,7 +83,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 99,
-      "streak": 12,
+      "streak": 13,
       "is_new": false
     },
     {
@@ -106,7 +106,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 98,
-      "streak": 5,
+      "streak": 6,
       "is_new": false
     },
     {
@@ -129,7 +129,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 35.53,
       "sector": "Healthcare",
       "rs_rating": 98,
-      "streak": 10,
+      "streak": 11,
       "is_new": false
     },
     {
@@ -152,7 +152,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 9.37,
       "sector": "Consumer Defensive",
       "rs_rating": 98,
-      "streak": 122,
+      "streak": 123,
       "is_new": false
     },
     {
@@ -175,7 +175,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 257.07,
       "sector": "Healthcare",
       "rs_rating": 96,
-      "streak": 38,
+      "streak": 39,
       "is_new": false
     },
     {
@@ -198,7 +198,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 67.46,
       "sector": "Consumer Defensive",
       "rs_rating": 95,
-      "streak": 42,
+      "streak": 43,
       "is_new": false
     },
     {
@@ -221,7 +221,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 18.14,
       "sector": "Consumer Cyclical",
       "rs_rating": 95,
-      "streak": 60,
+      "streak": 61,
       "is_new": false
     },
     {
@@ -244,7 +244,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 21.62,
       "sector": "Industrials",
       "rs_rating": 95,
-      "streak": 73,
+      "streak": 74,
       "is_new": false
     },
     {
@@ -267,7 +267,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 77.73,
       "sector": "Real Estate",
       "rs_rating": 95,
-      "streak": 42,
+      "streak": 43,
       "is_new": false
     },
     {
@@ -290,7 +290,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 33.22,
       "sector": "Basic Materials",
       "rs_rating": 94,
-      "streak": 36,
+      "streak": 37,
       "is_new": false
     },
     {
@@ -313,7 +313,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 96.95,
       "sector": "Healthcare",
       "rs_rating": 94,
-      "streak": 10,
+      "streak": 11,
       "is_new": false
     },
     {
@@ -336,7 +336,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 22.87,
       "sector": "Financial Services",
       "rs_rating": 94,
-      "streak": 40,
+      "streak": 41,
       "is_new": false
     },
     {
@@ -359,7 +359,30 @@ window.SCANNER_DATA = {
       "market_cap_b": 14.94,
       "sector": "Consumer Defensive",
       "rs_rating": 93,
-      "streak": 42,
+      "streak": 43,
+      "is_new": false
+    },
+    {
+      "ticker": "0322.HK",
+      "code": "0322",
+      "category": "standard",
+      "close": 13.72,
+      "above_ma50_pct": 6.88,
+      "pct_5d": 2.16,
+      "pct_20d": 1.93,
+      "pct_from_52w_high": -2.28,
+      "pct_from_52w_low": 44.12,
+      "avg_turnover_m": 172.63,
+      "last_date": "2026-12-09",
+      "ma50": 12.837,
+      "ma100": 12.523,
+      "ma200": 11.951,
+      "name": "康師傅控股",
+      "market_cap": 70230990848,
+      "market_cap_b": 70.23,
+      "sector": "Consumer Defensive",
+      "rs_rating": 93,
+      "streak": 43,
       "is_new": false
     },
     {
@@ -382,7 +405,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 66.75,
       "sector": "Industrials",
       "rs_rating": 93,
-      "streak": 38,
+      "streak": 39,
       "is_new": false
     },
     {
@@ -405,7 +428,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 18.05,
       "sector": "Healthcare",
       "rs_rating": 93,
-      "streak": 10,
+      "streak": 11,
       "is_new": false
     },
     {
@@ -428,7 +451,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 16.95,
       "sector": "Healthcare",
       "rs_rating": 93,
-      "streak": 2,
+      "streak": 3,
       "is_new": false
     },
     {
@@ -451,7 +474,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 92,
-      "streak": 3,
+      "streak": 4,
       "is_new": false
     },
     {
@@ -474,30 +497,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 117.04,
       "sector": "Consumer Cyclical",
       "rs_rating": 92,
-      "streak": 10,
-      "is_new": false
-    },
-    {
-      "ticker": "0322.HK",
-      "code": "0322",
-      "category": "standard",
-      "close": 13.72,
-      "above_ma50_pct": 6.88,
-      "pct_5d": 2.16,
-      "pct_20d": 1.93,
-      "pct_from_52w_high": -2.28,
-      "pct_from_52w_low": 44.12,
-      "avg_turnover_m": 172.63,
-      "last_date": "2026-12-09",
-      "ma50": 12.837,
-      "ma100": 12.523,
-      "ma200": 11.951,
-      "name": "康師傅控股",
-      "market_cap": 70230990848,
-      "market_cap_b": 70.23,
-      "sector": "Consumer Defensive",
-      "rs_rating": 92,
-      "streak": 42,
+      "streak": 11,
       "is_new": false
     },
     {
@@ -520,7 +520,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 225.42,
       "sector": "Industrials",
       "rs_rating": 92,
-      "streak": 8,
+      "streak": 9,
       "is_new": false
     },
     {
@@ -543,7 +543,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 165.66,
       "sector": "Utilities",
       "rs_rating": 92,
-      "streak": 106,
+      "streak": 107,
       "is_new": false
     },
     {
@@ -566,7 +566,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 225.12,
       "sector": "Industrials",
       "rs_rating": 92,
-      "streak": 10,
+      "streak": 11,
       "is_new": false
     },
     {
@@ -589,7 +589,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 91,
-      "streak": 2,
+      "streak": 3,
       "is_new": false
     },
     {
@@ -612,7 +612,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 143.94,
       "sector": "Real Estate",
       "rs_rating": 91,
-      "streak": 45,
+      "streak": 46,
       "is_new": false
     },
     {
@@ -635,7 +635,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 92.91,
       "sector": "Industrials",
       "rs_rating": 91,
-      "streak": 10,
+      "streak": 11,
       "is_new": false
     },
     {
@@ -658,7 +658,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 330.68,
       "sector": "Industrials",
       "rs_rating": 91,
-      "streak": 2,
+      "streak": 3,
       "is_new": false
     },
     {
@@ -681,7 +681,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 90,
-      "streak": 8,
+      "streak": 9,
       "is_new": false
     },
     {
@@ -704,7 +704,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 145.84,
       "sector": "Real Estate",
       "rs_rating": 90,
-      "streak": 42,
+      "streak": 43,
       "is_new": false
     },
     {
@@ -727,7 +727,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 137.24,
       "sector": "Utilities",
       "rs_rating": 90,
-      "streak": 60,
+      "streak": 61,
       "is_new": false
     },
     {
@@ -750,7 +750,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 90,
-      "streak": 10,
+      "streak": 11,
       "is_new": false
     },
     {
@@ -773,7 +773,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 76.62,
       "sector": "Industrials",
       "rs_rating": 90,
-      "streak": 10,
+      "streak": 11,
       "is_new": false
     },
     {
@@ -796,7 +796,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 12.87,
       "sector": "Healthcare",
       "rs_rating": 90,
-      "streak": 28,
+      "streak": 29,
       "is_new": false
     },
     {
@@ -819,7 +819,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 519.14,
       "sector": "Consumer Defensive",
       "rs_rating": 89,
-      "streak": 5,
+      "streak": 6,
       "is_new": false
     },
     {
@@ -842,7 +842,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 13.59,
       "sector": "Basic Materials",
       "rs_rating": 89,
-      "streak": 18,
+      "streak": 19,
       "is_new": false
     },
     {
@@ -869,7 +869,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 18.14,
       "sector": "Technology",
       "rs_rating": 88,
-      "streak": 6,
+      "streak": 7,
       "is_new": false
     },
     {
@@ -915,7 +915,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 88,
-      "streak": 3,
+      "streak": 4,
       "is_new": false
     },
     {
@@ -942,7 +942,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 87,
-      "streak": 5,
+      "streak": 6,
       "is_new": false
     },
     {
@@ -965,7 +965,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 33.56,
       "sector": "Consumer Defensive",
       "rs_rating": 87,
-      "streak": 28,
+      "streak": 29,
       "is_new": false
     },
     {
@@ -988,7 +988,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 49.79,
       "sector": "Industrials",
       "rs_rating": 87,
-      "streak": 8,
+      "streak": 9,
       "is_new": false
     },
     {
@@ -1011,7 +1011,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 39.75,
       "sector": "Industrials",
       "rs_rating": 86,
-      "streak": 10,
+      "streak": 11,
       "is_new": false
     },
     {
@@ -1034,7 +1034,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 27.94,
       "sector": "Financial Services",
       "rs_rating": 86,
-      "streak": 36,
+      "streak": 37,
       "is_new": false
     },
     {
@@ -1057,7 +1057,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 153.11,
       "sector": "Industrials",
       "rs_rating": 86,
-      "streak": 62,
+      "streak": 63,
       "is_new": false
     },
     {
@@ -1080,7 +1080,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 40.04,
       "sector": "Financial Services",
       "rs_rating": 86,
-      "streak": 10,
+      "streak": 11,
       "is_new": false
     },
     {
@@ -1103,7 +1103,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 216.79,
       "sector": "Consumer Cyclical",
       "rs_rating": 85,
-      "streak": 14,
+      "streak": 15,
       "is_new": false
     },
     {
@@ -1126,7 +1126,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 85,
-      "streak": 6,
+      "streak": 7,
       "is_new": false
     },
     {
@@ -1149,7 +1149,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 37.59,
       "sector": "Industrials",
       "rs_rating": 85,
-      "streak": 38,
+      "streak": 39,
       "is_new": false
     },
     {
@@ -1172,7 +1172,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 330.97,
       "sector": "Financial Services",
       "rs_rating": 85,
-      "streak": 42,
+      "streak": 43,
       "is_new": false
     },
     {
@@ -1199,6 +1199,29 @@ window.SCANNER_DATA = {
       "is_new": true
     },
     {
+      "ticker": "1816.HK",
+      "code": "1816",
+      "category": "standard",
+      "close": 3.35,
+      "above_ma50_pct": 0.72,
+      "pct_5d": -1.76,
+      "pct_20d": -2.33,
+      "pct_from_52w_high": -7.65,
+      "pct_from_52w_low": 26.42,
+      "avg_turnover_m": 229.49,
+      "last_date": "2026-12-09",
+      "ma50": 3.326,
+      "ma100": 3.132,
+      "ma200": 3.133,
+      "name": "中廣核電力",
+      "market_cap": 174725185536,
+      "market_cap_b": 174.73,
+      "sector": "Utilities",
+      "rs_rating": 85,
+      "streak": 45,
+      "is_new": false
+    },
+    {
       "ticker": "0934.HK",
       "code": "0934",
       "category": "standard",
@@ -1218,7 +1241,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 9.99,
       "sector": "Energy",
       "rs_rating": 85,
-      "streak": 40,
+      "streak": 41,
       "is_new": false
     },
     {
@@ -1241,7 +1264,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 85,
-      "streak": 10,
+      "streak": 11,
       "is_new": false
     },
     {
@@ -1264,7 +1287,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 179.54,
       "sector": "Real Estate",
       "rs_rating": 84,
-      "streak": 36,
+      "streak": 37,
       "is_new": false
     },
     {
@@ -1287,7 +1310,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 106.66,
       "sector": "Real Estate",
       "rs_rating": 84,
-      "streak": 12,
+      "streak": 13,
       "is_new": false
     },
     {
@@ -1310,30 +1333,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 190.24,
       "sector": "Utilities",
       "rs_rating": 84,
-      "streak": 42,
-      "is_new": false
-    },
-    {
-      "ticker": "1816.HK",
-      "code": "1816",
-      "category": "standard",
-      "close": 3.35,
-      "above_ma50_pct": 0.72,
-      "pct_5d": -1.76,
-      "pct_20d": -2.33,
-      "pct_from_52w_high": -7.65,
-      "pct_from_52w_low": 26.42,
-      "avg_turnover_m": 229.49,
-      "last_date": "2026-12-09",
-      "ma50": 3.326,
-      "ma100": 3.132,
-      "ma200": 3.133,
-      "name": "中廣核電力",
-      "market_cap": 174725185536,
-      "market_cap_b": 174.73,
-      "sector": "Utilities",
-      "rs_rating": 84,
-      "streak": 44,
+      "streak": 43,
       "is_new": false
     },
     {
@@ -1356,7 +1356,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 34.77,
       "sector": "Industrials",
       "rs_rating": 82,
-      "streak": 3,
+      "streak": 4,
       "is_new": false
     },
     {
@@ -1402,7 +1402,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 80,
-      "streak": 42,
+      "streak": 43,
       "is_new": false
     },
     {
@@ -1425,7 +1425,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 78,
-      "streak": 2,
+      "streak": 3,
       "is_new": false
     },
     {
@@ -1448,7 +1448,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 77,
-      "streak": 243,
+      "streak": 244,
       "is_new": false
     },
     {
@@ -1471,7 +1471,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 77,
-      "streak": 243,
+      "streak": 244,
       "is_new": false
     },
     {
