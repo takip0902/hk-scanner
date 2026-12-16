@@ -1,9 +1,9 @@
 window.SCANNER_DATA = {
   "scan_date": "2026-12-16",
-  "scan_timestamp": "2026-12-16T12:32:46.154737+08:00",
+  "scan_timestamp": "2026-12-16T12:58:07.917428+08:00",
   "previous_date": "2026-12-15",
   "total_universe": 5999,
-  "data_available": 2806,
+  "data_available": 2786,
   "total_qualified": 56,
   "new_count": 5,
   "removed_count": 7,
@@ -29,7 +29,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 13.34,
       "sector": "Consumer Cyclical",
       "rs_rating": 99,
-      "streak": 122,
+      "streak": 123,
       "is_new": false
     },
     {
@@ -56,7 +56,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 99,
-      "streak": 18,
+      "streak": 19,
       "is_new": false
     },
     {
@@ -69,7 +69,7 @@ window.SCANNER_DATA = {
       "pct_20d": 249.48,
       "pct_from_52w_high": 0.0,
       "pct_from_52w_low": 606.66,
-      "avg_turnover_m": 52.46,
+      "avg_turnover_m": 52.47,
       "last_date": "2026-12-16",
       "ma10": 276.26,
       "ma20": 204.928,
@@ -83,7 +83,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 99,
-      "streak": 14,
+      "streak": 15,
       "is_new": false
     },
     {
@@ -106,7 +106,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 98,
-      "streak": 11,
+      "streak": 12,
       "is_new": false
     },
     {
@@ -129,7 +129,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 257.07,
       "sector": "Healthcare",
       "rs_rating": 97,
-      "streak": 44,
+      "streak": 45,
       "is_new": false
     },
     {
@@ -152,30 +152,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 14.94,
       "sector": "Consumer Defensive",
       "rs_rating": 96,
-      "streak": 48,
-      "is_new": false
-    },
-    {
-      "ticker": "6655.HK",
-      "code": "6655",
-      "category": "standard",
-      "close": 18.48,
-      "above_ma50_pct": 13.23,
-      "pct_5d": 1.93,
-      "pct_20d": 9.18,
-      "pct_from_52w_high": -3.05,
-      "pct_from_52w_low": 65.76,
-      "avg_turnover_m": 31.93,
-      "last_date": "2026-12-16",
-      "ma50": 16.32,
-      "ma100": 15.528,
-      "ma200": 15.028,
-      "name": "華新建材",
-      "market_cap": 33222350848,
-      "market_cap_b": 33.22,
-      "sector": "Basic Materials",
-      "rs_rating": 95,
-      "streak": 42,
+      "streak": 49,
       "is_new": false
     },
     {
@@ -198,7 +175,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 67.46,
       "sector": "Consumer Defensive",
       "rs_rating": 95,
-      "streak": 48,
+      "streak": 49,
       "is_new": false
     },
     {
@@ -221,7 +198,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 18.14,
       "sector": "Consumer Cyclical",
       "rs_rating": 95,
-      "streak": 66,
+      "streak": 67,
       "is_new": false
     },
     {
@@ -244,7 +221,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 14.3,
       "sector": "Financial Services",
       "rs_rating": 95,
-      "streak": 2,
+      "streak": 3,
       "is_new": false
     },
     {
@@ -271,6 +248,29 @@ window.SCANNER_DATA = {
       "is_new": true
     },
     {
+      "ticker": "6655.HK",
+      "code": "6655",
+      "category": "standard",
+      "close": 18.48,
+      "above_ma50_pct": 13.23,
+      "pct_5d": 1.93,
+      "pct_20d": 9.18,
+      "pct_from_52w_high": -3.05,
+      "pct_from_52w_low": 65.76,
+      "avg_turnover_m": 31.93,
+      "last_date": "2026-12-16",
+      "ma50": 16.32,
+      "ma100": 15.528,
+      "ma200": 15.028,
+      "name": "華新建材",
+      "market_cap": 33222350848,
+      "market_cap_b": 33.22,
+      "sector": "Basic Materials",
+      "rs_rating": 94,
+      "streak": 43,
+      "is_new": false
+    },
+    {
       "ticker": "0144.HK",
       "code": "0144",
       "category": "standard",
@@ -290,7 +290,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 66.75,
       "sector": "Industrials",
       "rs_rating": 94,
-      "streak": 44,
+      "streak": 45,
       "is_new": false
     },
     {
@@ -313,7 +313,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 22.87,
       "sector": "Financial Services",
       "rs_rating": 94,
-      "streak": 46,
+      "streak": 47,
       "is_new": false
     },
     {
@@ -336,7 +336,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 13.59,
       "sector": "Basic Materials",
       "rs_rating": 93,
-      "streak": 24,
+      "streak": 25,
       "is_new": false
     },
     {
@@ -359,7 +359,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 96.95,
       "sector": "Healthcare",
       "rs_rating": 93,
-      "streak": 16,
+      "streak": 17,
       "is_new": false
     },
     {
@@ -386,7 +386,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 92,
-      "streak": 2,
+      "streak": 3,
       "is_new": false
     },
     {
@@ -409,7 +409,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 92,
-      "streak": 9,
+      "streak": 10,
       "is_new": false
     },
     {
@@ -432,7 +432,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 117.04,
       "sector": "Consumer Cyclical",
       "rs_rating": 92,
-      "streak": 16,
+      "streak": 17,
       "is_new": false
     },
     {
@@ -455,7 +455,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 70.23,
       "sector": "Consumer Defensive",
       "rs_rating": 92,
-      "streak": 48,
+      "streak": 49,
       "is_new": false
     },
     {
@@ -478,31 +478,8 @@ window.SCANNER_DATA = {
       "market_cap_b": 12.87,
       "sector": "Healthcare",
       "rs_rating": 92,
-      "streak": 34,
+      "streak": 35,
       "is_new": false
-    },
-    {
-      "ticker": "0517.HK",
-      "code": "0517",
-      "category": "standard",
-      "close": 6.91,
-      "above_ma50_pct": 0.57,
-      "pct_5d": 3.13,
-      "pct_20d": -0.43,
-      "pct_from_52w_high": -4.03,
-      "pct_from_52w_low": 38.87,
-      "avg_turnover_m": 7.07,
-      "last_date": "2026-12-16",
-      "ma50": 6.871,
-      "ma100": 6.471,
-      "ma200": 6.103,
-      "name": "中遠海運國際",
-      "market_cap": 9572794368,
-      "market_cap_b": 9.57,
-      "sector": "Industrials",
-      "rs_rating": 92,
-      "streak": 1,
-      "is_new": true
     },
     {
       "ticker": "3998.HK",
@@ -524,7 +501,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 51.01,
       "sector": "Consumer Cyclical",
       "rs_rating": 91,
-      "streak": 4,
+      "streak": 5,
       "is_new": false
     },
     {
@@ -547,7 +524,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 33.56,
       "sector": "Consumer Defensive",
       "rs_rating": 91,
-      "streak": 34,
+      "streak": 35,
       "is_new": false
     },
     {
@@ -570,54 +547,31 @@ window.SCANNER_DATA = {
       "market_cap_b": 10.29,
       "sector": "Consumer Defensive",
       "rs_rating": 91,
-      "streak": 4,
+      "streak": 5,
       "is_new": false
     },
     {
-      "ticker": "9633.HK",
-      "code": "9633",
+      "ticker": "0517.HK",
+      "code": "0517",
       "category": "standard",
-      "close": 48.04,
-      "above_ma50_pct": 7.6,
-      "pct_5d": 0.63,
-      "pct_20d": 3.67,
-      "pct_from_52w_high": -3.38,
-      "pct_from_52w_low": 25.1,
-      "avg_turnover_m": 294.25,
+      "close": 6.91,
+      "above_ma50_pct": 0.57,
+      "pct_5d": 3.13,
+      "pct_20d": -0.43,
+      "pct_from_52w_high": -4.03,
+      "pct_from_52w_low": 38.87,
+      "avg_turnover_m": 7.07,
       "last_date": "2026-12-16",
-      "ma50": 44.649,
-      "ma100": 43.068,
-      "ma200": 43.232,
-      "name": "農夫山泉",
-      "market_cap": 519136870400,
-      "market_cap_b": 519.14,
-      "sector": "Consumer Defensive",
-      "rs_rating": 90,
-      "streak": 11,
-      "is_new": false
-    },
-    {
-      "ticker": "1766.HK",
-      "code": "1766",
-      "category": "standard",
-      "close": 5.815,
-      "above_ma50_pct": 6.03,
-      "pct_5d": 3.19,
-      "pct_20d": 3.56,
-      "pct_from_52w_high": -2.27,
-      "pct_from_52w_low": 33.25,
-      "avg_turnover_m": 110.05,
-      "last_date": "2026-12-16",
-      "ma50": 5.484,
-      "ma100": 5.315,
-      "ma200": 5.117,
-      "name": "中國中車",
-      "market_cap": 153108430848,
-      "market_cap_b": 153.11,
+      "ma50": 6.871,
+      "ma100": 6.471,
+      "ma200": 6.103,
+      "name": "中遠海運國際",
+      "market_cap": 9572794368,
+      "market_cap_b": 9.57,
       "sector": "Industrials",
-      "rs_rating": 90,
-      "streak": 68,
-      "is_new": false
+      "rs_rating": 91,
+      "streak": 1,
+      "is_new": true
     },
     {
       "ticker": "0293.HK",
@@ -639,7 +593,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 76.62,
       "sector": "Industrials",
       "rs_rating": 90,
-      "streak": 16,
+      "streak": 17,
       "is_new": false
     },
     {
@@ -662,7 +616,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 145.84,
       "sector": "Real Estate",
       "rs_rating": 90,
-      "streak": 48,
+      "streak": 49,
       "is_new": false
     },
     {
@@ -685,7 +639,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 90,
-      "streak": 16,
+      "streak": 17,
       "is_new": false
     },
     {
@@ -708,7 +662,53 @@ window.SCANNER_DATA = {
       "market_cap_b": 165.66,
       "sector": "Utilities",
       "rs_rating": 90,
-      "streak": 112,
+      "streak": 113,
+      "is_new": false
+    },
+    {
+      "ticker": "9633.HK",
+      "code": "9633",
+      "category": "standard",
+      "close": 48.04,
+      "above_ma50_pct": 7.6,
+      "pct_5d": 0.63,
+      "pct_20d": 3.67,
+      "pct_from_52w_high": -3.38,
+      "pct_from_52w_low": 25.1,
+      "avg_turnover_m": 294.25,
+      "last_date": "2026-12-16",
+      "ma50": 44.649,
+      "ma100": 43.068,
+      "ma200": 43.232,
+      "name": "農夫山泉",
+      "market_cap": 519136870400,
+      "market_cap_b": 519.14,
+      "sector": "Consumer Defensive",
+      "rs_rating": 89,
+      "streak": 12,
+      "is_new": false
+    },
+    {
+      "ticker": "1766.HK",
+      "code": "1766",
+      "category": "standard",
+      "close": 5.815,
+      "above_ma50_pct": 6.03,
+      "pct_5d": 3.19,
+      "pct_20d": 3.56,
+      "pct_from_52w_high": -2.27,
+      "pct_from_52w_low": 33.25,
+      "avg_turnover_m": 110.05,
+      "last_date": "2026-12-16",
+      "ma50": 5.484,
+      "ma100": 5.315,
+      "ma200": 5.117,
+      "name": "中國中車",
+      "market_cap": 153108430848,
+      "market_cap_b": 153.11,
+      "sector": "Industrials",
+      "rs_rating": 89,
+      "streak": 69,
       "is_new": false
     },
     {
@@ -731,7 +731,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 49.79,
       "sector": "Industrials",
       "rs_rating": 89,
-      "streak": 14,
+      "streak": 15,
       "is_new": false
     },
     {
@@ -754,7 +754,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 648.91,
       "sector": "Consumer Cyclical",
       "rs_rating": 89,
-      "streak": 6,
+      "streak": 7,
       "is_new": false
     },
     {
@@ -800,30 +800,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 88,
-      "streak": 14,
-      "is_new": false
-    },
-    {
-      "ticker": "3311.HK",
-      "code": "3311",
-      "category": "standard",
-      "close": 8.605,
-      "above_ma50_pct": 1.15,
-      "pct_5d": 4.56,
-      "pct_20d": -1.54,
-      "pct_from_52w_high": -5.61,
-      "pct_from_52w_low": 28.66,
-      "avg_turnover_m": 37.65,
-      "last_date": "2026-12-16",
-      "ma50": 8.507,
-      "ma100": 8.321,
-      "ma200": 8.175,
-      "name": "中國建築國際",
-      "market_cap": 46087340032,
-      "market_cap_b": 46.09,
-      "sector": "Industrials",
-      "rs_rating": 88,
-      "streak": 2,
+      "streak": 15,
       "is_new": false
     },
     {
@@ -869,7 +846,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 39.75,
       "sector": "Industrials",
       "rs_rating": 87,
-      "streak": 16,
+      "streak": 17,
       "is_new": false
     },
     {
@@ -892,7 +869,30 @@ window.SCANNER_DATA = {
       "market_cap_b": 216.79,
       "sector": "Consumer Cyclical",
       "rs_rating": 87,
-      "streak": 20,
+      "streak": 21,
+      "is_new": false
+    },
+    {
+      "ticker": "3311.HK",
+      "code": "3311",
+      "category": "standard",
+      "close": 8.605,
+      "above_ma50_pct": 1.15,
+      "pct_5d": 4.56,
+      "pct_20d": -1.54,
+      "pct_from_52w_high": -5.61,
+      "pct_from_52w_low": 28.66,
+      "avg_turnover_m": 37.65,
+      "last_date": "2026-12-16",
+      "ma50": 8.507,
+      "ma100": 8.321,
+      "ma200": 8.175,
+      "name": "中國建築國際",
+      "market_cap": 46087340032,
+      "market_cap_b": 46.09,
+      "sector": "Industrials",
+      "rs_rating": 87,
+      "streak": 3,
       "is_new": false
     },
     {
@@ -915,30 +915,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 64.41,
       "sector": "Energy",
       "rs_rating": 87,
-      "streak": 6,
-      "is_new": false
-    },
-    {
-      "ticker": "2588.HK",
-      "code": "2588",
-      "category": "standard",
-      "close": 81.05,
-      "above_ma50_pct": 7.31,
-      "pct_5d": 1.82,
-      "pct_20d": 2.47,
-      "pct_from_52w_high": -7.15,
-      "pct_from_52w_low": 20.52,
-      "avg_turnover_m": 53.52,
-      "last_date": "2026-12-16",
-      "ma50": 75.526,
-      "ma100": 74.001,
-      "ma200": 74.907,
-      "name": "中銀航空租賃",
-      "market_cap": 54098100224,
-      "market_cap_b": 54.1,
-      "sector": "Industrials",
-      "rs_rating": 86,
-      "streak": 2,
+      "streak": 7,
       "is_new": false
     },
     {
@@ -961,7 +938,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 27.94,
       "sector": "Financial Services",
       "rs_rating": 86,
-      "streak": 42,
+      "streak": 43,
       "is_new": false
     },
     {
@@ -984,7 +961,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 29.26,
       "sector": "Technology",
       "rs_rating": 86,
-      "streak": 4,
+      "streak": 5,
       "is_new": false
     },
     {
@@ -1007,7 +984,30 @@ window.SCANNER_DATA = {
       "market_cap_b": 137.24,
       "sector": "Utilities",
       "rs_rating": 86,
-      "streak": 66,
+      "streak": 67,
+      "is_new": false
+    },
+    {
+      "ticker": "2588.HK",
+      "code": "2588",
+      "category": "standard",
+      "close": 81.05,
+      "above_ma50_pct": 7.31,
+      "pct_5d": 1.82,
+      "pct_20d": 2.47,
+      "pct_from_52w_high": -7.15,
+      "pct_from_52w_low": 20.52,
+      "avg_turnover_m": 53.52,
+      "last_date": "2026-12-16",
+      "ma50": 75.526,
+      "ma100": 74.001,
+      "ma200": 74.907,
+      "name": "中銀航空租賃",
+      "market_cap": 54098100224,
+      "market_cap_b": 54.1,
+      "sector": "Industrials",
+      "rs_rating": 85,
+      "streak": 3,
       "is_new": false
     },
     {
@@ -1030,7 +1030,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 197.07,
       "sector": "Consumer Cyclical",
       "rs_rating": 85,
-      "streak": 2,
+      "streak": 3,
       "is_new": false
     },
     {
@@ -1053,7 +1053,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 34.77,
       "sector": "Industrials",
       "rs_rating": 85,
-      "streak": 9,
+      "streak": 10,
       "is_new": false
     },
     {
@@ -1076,7 +1076,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 37.59,
       "sector": "Industrials",
       "rs_rating": 85,
-      "streak": 44,
+      "streak": 45,
       "is_new": false
     },
     {
@@ -1099,7 +1099,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 106.66,
       "sector": "Real Estate",
       "rs_rating": 85,
-      "streak": 18,
+      "streak": 19,
       "is_new": false
     },
     {
@@ -1122,7 +1122,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 85,
-      "streak": 2,
+      "streak": 3,
       "is_new": false
     },
     {
@@ -1145,7 +1145,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 179.54,
       "sector": "Real Estate",
       "rs_rating": 84,
-      "streak": 42,
+      "streak": 43,
       "is_new": false
     },
     {
@@ -1168,7 +1168,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 8.87,
       "sector": "Industrials",
       "rs_rating": 83,
-      "streak": 4,
+      "streak": 5,
       "is_new": false
     },
     {
@@ -1190,8 +1190,8 @@ window.SCANNER_DATA = {
       "market_cap": 0,
       "market_cap_b": 0,
       "sector": "",
-      "rs_rating": 81,
-      "streak": 8,
+      "rs_rating": 80,
+      "streak": 9,
       "is_new": false
     },
     {
@@ -1213,8 +1213,8 @@ window.SCANNER_DATA = {
       "market_cap": 51091808256,
       "market_cap_b": 51.09,
       "sector": "Utilities",
-      "rs_rating": 80,
-      "streak": 2,
+      "rs_rating": 79,
+      "streak": 3,
       "is_new": false
     },
     {
@@ -1241,29 +1241,6 @@ window.SCANNER_DATA = {
       "is_new": true
     },
     {
-      "ticker": "0902.HK",
-      "code": "0902",
-      "category": "standard",
-      "close": 6.11,
-      "above_ma50_pct": 1.48,
-      "pct_5d": 1.41,
-      "pct_20d": -1.61,
-      "pct_from_52w_high": -13.1,
-      "pct_from_52w_low": 23.72,
-      "avg_turnover_m": 155.04,
-      "last_date": "2026-12-16",
-      "ma50": 6.021,
-      "ma100": 5.887,
-      "ma200": 5.902,
-      "name": "華能國際電力股份",
-      "market_cap": 103293452288,
-      "market_cap_b": 103.29,
-      "sector": "Utilities",
-      "rs_rating": 76,
-      "streak": 2,
-      "is_new": false
-    },
-    {
       "ticker": "3152.HK",
       "code": "3152",
       "category": "standard",
@@ -1283,7 +1260,7 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 76,
-      "streak": 249,
+      "streak": 250,
       "is_new": false
     },
     {
@@ -1306,7 +1283,30 @@ window.SCANNER_DATA = {
       "market_cap_b": 0,
       "sector": "",
       "rs_rating": 76,
-      "streak": 249,
+      "streak": 250,
+      "is_new": false
+    },
+    {
+      "ticker": "0902.HK",
+      "code": "0902",
+      "category": "standard",
+      "close": 6.11,
+      "above_ma50_pct": 1.48,
+      "pct_5d": 1.41,
+      "pct_20d": -1.61,
+      "pct_from_52w_high": -13.1,
+      "pct_from_52w_low": 23.72,
+      "avg_turnover_m": 155.04,
+      "last_date": "2026-12-16",
+      "ma50": 6.021,
+      "ma100": 5.887,
+      "ma200": 5.902,
+      "name": "華能國際電力股份",
+      "market_cap": 103293452288,
+      "market_cap_b": 103.29,
+      "sector": "Utilities",
+      "rs_rating": 75,
+      "streak": 3,
       "is_new": false
     }
   ],
